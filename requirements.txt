@@ -1,0 +1,7 @@
+nodriver
+aiohttp
+selectolax
+python-dotenv
+colorama
+google-genai
+requests
